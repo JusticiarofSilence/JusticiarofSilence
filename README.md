@@ -13,6 +13,7 @@ https://www.youtube.com/watch?v=sSJXFMVgrP8
 
 There is no say for certain if she will return to Pony Town now, but there is a good chance she could be lurking, or try to return. Please do not try to interact with her, simply block her. She is notorious for trying to guilt trip and claim she has changed. She cannot, and refuses to see what she has done wrong.
 
+I know you are lurking Mabel. Seriously get the fuck off the internet you are sick. And stop feeding people lies.
 
 <!--
 **JusticiarofSilence/JusticiarofSilence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

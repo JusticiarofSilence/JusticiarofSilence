@@ -15,7 +15,8 @@ There is no say for certain if she will return to Pony Town now, but there is a 
 
 Please do beware she does have multiple other GitHub accounts, if anyone is aware and can let me know which ones are her it would be appreciated and I can list them down!!
 
-I know you are lurking Mabel. Seriously get the fuck off the internet you are sick. And stop feeding people lies.
+Mabels other GitHubs found so far:
+EternalSugarCookie, AFFOGOD, PulpoCookie, TimeShadowCookie (possible), Weirdmageddon 
 
 <!--
 **JusticiarofSilence/JusticiarofSilence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

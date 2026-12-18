@@ -13,6 +13,8 @@ https://www.youtube.com/watch?v=sSJXFMVgrP8
 
 There is no say for certain if she will return to Pony Town now, but there is a good chance she could be lurking, or try to return. Please do not try to interact with her, simply block her. She is notorious for trying to guilt trip and claim she has changed. She cannot, and refuses to see what she has done wrong.
 
+Please do beware she does have multiple other GitHub accounts, if anyone is aware and can let me know which ones are her it would be appreciated and I can list them down!!
+
 I know you are lurking Mabel. Seriously get the fuck off the internet you are sick. And stop feeding people lies.
 
 <!--
